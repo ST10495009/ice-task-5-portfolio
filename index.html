@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Alex Portfolio - Codeburg</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body */
+    body {
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+      color: #411240;
+      background-color: #e8dee7;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0974c0;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2rem;
+    }
+    section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    /* Portfolio Cards */
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .card {
+      background-color: #d29bff;
+      padding: 1rem;
+      border-radius: 4px;
+      width: 250px;
+      text-align: center;
+      border: 1px solid #ccc;
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+      color: #411240;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    footer ul {
+      list-style: none;
+      margin-bottom: 0.5rem;
+    }
+    footer ul li {
+      display: inline;
+      margin: 0 10px;
+    }
+    footer a {
+      text-decoration: none;
+      color: #0974c0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Alex in Codeburg</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me:</h2>
+      <p>Hello! I'm Alex from Codeburg, passionate about digital creativity and building projects that have real-world impact. My goal is to combine code and design to solve meaningful problems in a way that helps others.</p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+      <h2>Portfolio:</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Project E-shop</h3>
+          <p>A responsive website that helps local businesses showcase their products online.</p>
+        </div>
+        <div class="card">
+          <h3>CodeConnect</h3>
+          <p>A social platform connecting developers in Codeburg for collaborative projects.</p>
+        </div>
+        <div class="card">
+          <h3>PixelGarden</h3>
+          <p>An interactive digital art gallery celebrating creativity in urban spaces.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <ul>
+      <li><a href="mailto:alex@codeburg.com">Email</a></li>
+      <li><a href="#">GitHub</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul>
+    <p>&copy; 2025 Alex - Codeburg</p>
+  </footer>
+
+</body>
+</html>
